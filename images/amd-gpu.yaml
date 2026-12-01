@@ -1,0 +1,76 @@
+apiVersion: mirror.suanova.io/v1alpha1
+kind: ImageMirrorList
+metadata:
+  name: amd-gpu
+  description: AMD GPU Operator (ROCm) controller, device plugin, metrics exporter and KMM images.
+
+spec:
+  defaults:
+    platforms:
+      - linux/amd64
+
+  images:
+    - name: gpu-operator
+      source: docker.io/rocm/gpu-operator
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/gpu-operator
+      versions:
+        - tag: "v1.5.1"
+          digest: sha256:572243df68701bd9f239820966ac333b75bf02182cb930ab7ef4bcc9232948e8
+
+    - name: gpu-operator-utils
+      source: docker.io/rocm/gpu-operator-utils
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/gpu-operator-utils
+      versions:
+        - tag: "v1.5.1"
+          digest: sha256:7412c4492be5bc5ed0d9925813a1f244377155a52f72376e1aeab9c4dc0380e0
+
+    - name: k8s-device-plugin
+      source: docker.io/rocm/k8s-device-plugin
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/k8s-device-plugin
+      versions:
+        - tag: "1.31.0.12"
+          digest: sha256:6437c74f6566e5d11c20c42369fca7194315943aea91f7bd6c98de1b19caf117
+        - tag: "labeller-1.31.0.12"
+          digest: sha256:c7a7a8634b0a29f230e923858c4bd8c670446d6ae3f1f4f60a96fcd26632c6c3
+
+    - name: device-metrics-exporter
+      source: docker.io/rocm/device-metrics-exporter
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/device-metrics-exporter
+      versions:
+        - tag: "v1.5.1"
+          digest: sha256:cbef5772c435d648ebd6de705517c4978efdb4b5650952c6797cc2bf15af747a
+
+    - name: rocm-terminal
+      source: docker.io/rocm/rocm-terminal
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/rocm-terminal
+      versions:
+        - tag: "6.4"
+          digest: sha256:72b323c5d56c511ea75f7353d0fee04e637390dd4874d414020284627a658014
+
+    - name: kernel-module-management-operator
+      source: docker.io/rocm/kernel-module-management-operator
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-operator
+      versions:
+        - tag: "v1.5.1"
+          digest: sha256:8164cf7b453eb809063c0819cca2077042eb9a7a2e5a50fb4337ef29beff2a4a
+
+    - name: kernel-module-management-webhook-server
+      source: docker.io/rocm/kernel-module-management-webhook-server
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-webhook-server
+      versions:
+        - tag: "v1.5.1"
+          digest: sha256:e68b6908d6d12cd306a29f17429c94b68fd419f59849297921bd3aa00469df82
+
+    - name: kernel-module-management-worker
+      source: docker.io/rocm/kernel-module-management-worker
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-worker
+      versions:
+        - tag: "v1.5.1"
+          digest: sha256:25a0a0768f9e7dd9dafb064a3e4e398e8ef4c5fdbdd2d74a7522d498aa35f6d6
+
+    - name: kernel-module-management-signimage
+      source: docker.io/rocm/kernel-module-management-signimage
+      target: harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-signimage
+      versions:
+        - tag: "v1.5.1"
+          digest: sha256:a6b5a8bd5d15854c6bc0b14f99be76b746492a62bc56a5fbed017c0fac71d669

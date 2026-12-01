@@ -14,6 +14,8 @@ spec:
       versions:
         - tag: "1.38.0"
           digest: sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4
+        - tag: "1.36"
+          digest: sha256:73aaf090f3d85aa34ee199857f03fa3a95c8ede2ffd4cc2cdb5b94e566b11662
     - name: registry
       source: docker.io/library/registry
       target: harbor.isuanova.com/mirrors/docker.io/library/registry
@@ -129,6 +131,8 @@ spec:
           digest: sha256:2fa1c99ad09bdf2c8ad97706a4ad2fd548c84d5ecd70ba32a6152c667b96c4d2
         - tag: "v0.20.1"
           digest: sha256:6fc5c9af9176e1acb5ce57a4a1d0c0d3eb25cd34f5bdd0efefebf0efe45a8379
+        - tag: "v0.18.3"
+          digest: sha256:f9ef2ebee55141a1758d3c0a87bb701f5db2adf6856f7218b11bc2bac7b63862
     - name: pause
       source: registry.k8s.io/pause
       target: harbor.isuanova.com/mirrors/registry.k8s.io/pause
