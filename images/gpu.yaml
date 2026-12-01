@@ -58,6 +58,8 @@ spec:
       versions:
         - tag: "595-5.15.0-186-generic-ubuntu22.04"
           digest: sha256:132ff748143e522eecf2da238a9e8764aad5c10611826a7ff536400f41d02060
+        - tag: "595-6.8.0-136-generic-ubuntu24.04"
+          digest: sha256:4b56e4b2a63fcdd0cbbb49da7f9118216ab22cc3d2b9ea6e579915f5c59349b0
 
     - name: gpu-operator
       source: nvcr.io/nvidia/gpu-operator
