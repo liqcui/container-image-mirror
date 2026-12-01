@@ -1282,6 +1282,13 @@
           "platforms": [
             "linux/amd64"
           ]
+        },
+        {
+          "tag": "595-6.8.0-151-generic-ubuntu24.04",
+          "digest": "sha256:0c1f82be3a7f9102b442e0a980810a7761a8039abee74d92e4020ae9321b2980",
+          "platforms": [
+            "linux/amd64"
+          ]
         }
       ]
     },
