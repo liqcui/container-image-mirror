@@ -73,6 +73,13 @@
       "target": "harbor.isuanova.com/mirrors/docker.io/library/busybox",
       "versions": [
         {
+          "tag": "1.36",
+          "digest": "sha256:73aaf090f3d85aa34ee199857f03fa3a95c8ede2ffd4cc2cdb5b94e566b11662",
+          "platforms": [
+            "linux/amd64"
+          ]
+        },
+        {
           "tag": "1.38.0",
           "digest": "sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4",
           "platforms": [
@@ -465,6 +472,22 @@
       ]
     },
     {
+      "id": "amd-gpu/device-metrics-exporter",
+      "name": "device-metrics-exporter",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/device-metrics-exporter",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/device-metrics-exporter",
+      "versions": [
+        {
+          "tag": "v1.5.1",
+          "digest": "sha256:cbef5772c435d648ebd6de705517c4978efdb4b5650952c6797cc2bf15af747a",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kubernetes/dns-node-cache",
       "name": "dns-node-cache",
       "category": "kubernetes",
@@ -568,6 +591,22 @@
       ]
     },
     {
+      "id": "amd-gpu/gpu-operator",
+      "name": "gpu-operator",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/gpu-operator",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/gpu-operator",
+      "versions": [
+        {
+          "tag": "v1.5.1",
+          "digest": "sha256:572243df68701bd9f239820966ac333b75bf02182cb930ab7ef4bcc9232948e8",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
       "id": "gpu/gpu-operator",
       "name": "gpu-operator",
       "category": "gpu",
@@ -577,6 +616,22 @@
         {
           "tag": "v26.7.2",
           "digest": "sha256:02933b43d286d1321cd0dadd460b9ae8f5e5c0ee99a087e2d10254febc94ba45",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amd-gpu/gpu-operator-utils",
+      "name": "gpu-operator-utils",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/gpu-operator-utils",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/gpu-operator-utils",
+      "versions": [
+        {
+          "tag": "v1.5.1",
+          "digest": "sha256:7412c4492be5bc5ed0d9925813a1f244377155a52f72376e1aeab9c4dc0380e0",
           "platforms": [
             "linux/amd64"
           ]
@@ -600,6 +655,29 @@
       ]
     },
     {
+      "id": "amd-gpu/k8s-device-plugin",
+      "name": "k8s-device-plugin",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/k8s-device-plugin",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/k8s-device-plugin",
+      "versions": [
+        {
+          "tag": "1.31.0.12",
+          "digest": "sha256:6437c74f6566e5d11c20c42369fca7194315943aea91f7bd6c98de1b19caf117",
+          "platforms": [
+            "linux/amd64"
+          ]
+        },
+        {
+          "tag": "labeller-1.31.0.12",
+          "digest": "sha256:c7a7a8634b0a29f230e923858c4bd8c670446d6ae3f1f4f60a96fcd26632c6c3",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
       "id": "gpu/k8s-device-plugin",
       "name": "k8s-device-plugin",
       "category": "gpu",
@@ -609,6 +687,70 @@
         {
           "tag": "v0.20.1",
           "digest": "sha256:27c1b2553a690ca3d29889dcd61df97525d46f58272c0be8dc63c2b18f120075",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amd-gpu/kernel-module-management-operator",
+      "name": "kernel-module-management-operator",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/kernel-module-management-operator",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-operator",
+      "versions": [
+        {
+          "tag": "v1.5.1",
+          "digest": "sha256:8164cf7b453eb809063c0819cca2077042eb9a7a2e5a50fb4337ef29beff2a4a",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amd-gpu/kernel-module-management-signimage",
+      "name": "kernel-module-management-signimage",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/kernel-module-management-signimage",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-signimage",
+      "versions": [
+        {
+          "tag": "v1.5.1",
+          "digest": "sha256:a6b5a8bd5d15854c6bc0b14f99be76b746492a62bc56a5fbed017c0fac71d669",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amd-gpu/kernel-module-management-webhook-server",
+      "name": "kernel-module-management-webhook-server",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/kernel-module-management-webhook-server",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-webhook-server",
+      "versions": [
+        {
+          "tag": "v1.5.1",
+          "digest": "sha256:e68b6908d6d12cd306a29f17429c94b68fd419f59849297921bd3aa00469df82",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amd-gpu/kernel-module-management-worker",
+      "name": "kernel-module-management-worker",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/kernel-module-management-worker",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/kernel-module-management-worker",
+      "versions": [
+        {
+          "tag": "v1.5.1",
+          "digest": "sha256:25a0a0768f9e7dd9dafb064a3e4e398e8ef4c5fdbdd2d74a7522d498aa35f6d6",
           "platforms": [
             "linux/amd64"
           ]
@@ -1247,6 +1389,13 @@
       "target": "harbor.isuanova.com/mirrors/registry.k8s.io/nfd/node-feature-discovery",
       "versions": [
         {
+          "tag": "v0.18.3",
+          "digest": "sha256:f9ef2ebee55141a1758d3c0a87bb701f5db2adf6856f7218b11bc2bac7b63862",
+          "platforms": [
+            "linux/amd64"
+          ]
+        },
+        {
           "tag": "v0.19.0",
           "digest": "sha256:2fa1c99ad09bdf2c8ad97706a4ad2fd548c84d5ecd70ba32a6152c667b96c4d2",
           "platforms": [
@@ -1529,6 +1678,22 @@
         {
           "tag": "3.1.2",
           "digest": "sha256:82f6ff4a7f982960c8aa51617fea3aabc485df6e55cce80d22deb1de36f1bc3c",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amd-gpu/rocm-terminal",
+      "name": "rocm-terminal",
+      "category": "amd-gpu",
+      "source": "docker.io/rocm/rocm-terminal",
+      "target": "harbor.isuanova.com/mirrors/docker.io/rocm/rocm-terminal",
+      "versions": [
+        {
+          "tag": "6.4",
+          "digest": "sha256:72b323c5d56c511ea75f7353d0fee04e637390dd4874d414020284627a658014",
           "platforms": [
             "linux/amd64"
           ]
