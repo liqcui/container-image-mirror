@@ -1282,6 +1282,34 @@
           "platforms": [
             "linux/amd64"
           ]
+        },
+        {
+          "tag": "595-6.8.0-137-generic-ubuntu24.04",
+          "digest": "sha256:28b2ca036c3de99cf04187af8829da3403c08bbf47b7ac16c7e937653b70dd88",
+          "platforms": [
+            "linux/amd64"
+          ]
+        },
+        {
+          "tag": "595-6.8.0-147-generic-ubuntu24.04",
+          "digest": "sha256:438d1f7e85cc7272532f53c2c560baffe59fe1c9af232774224995476e407f69",
+          "platforms": [
+            "linux/amd64"
+          ]
+        },
+        {
+          "tag": "595-6.8.0-149-generic-ubuntu24.04",
+          "digest": "sha256:0b952474b0a97c1ee0e6d6c27a0720c2c325b8f0150fc78fa954d3181efc1fa8",
+          "platforms": [
+            "linux/amd64"
+          ]
+        },
+        {
+          "tag": "595-6.8.0-151-generic-ubuntu24.04",
+          "digest": "sha256:0c1f82be3a7f9102b442e0a980810a7761a8039abee74d92e4020ae9321b2980",
+          "platforms": [
+            "linux/amd64"
+          ]
         }
       ]
     },
