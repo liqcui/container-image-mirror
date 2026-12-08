@@ -41,3 +41,9 @@ spec:
     - host: download.t-head.cn
       auth: anonymous
       tlsVerify: true
+    # Alibaba Cloud ACK vendor registry (T-Head PPU device-plugin stack,
+    # images/thead.yaml). Anonymous pull; known flaky TLS from some networks
+    # (sync.sh has its own retry policy).
+    - host: registry-cn-wulanchabu.ack.aliyuncs.com
+      auth: anonymous
+      tlsVerify: true

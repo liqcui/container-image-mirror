@@ -623,6 +623,22 @@
       ]
     },
     {
+      "id": "thead/gpu-prometheus-exporter-ppu",
+      "name": "gpu-prometheus-exporter-ppu",
+      "category": "thead",
+      "source": "registry-cn-wulanchabu.ack.aliyuncs.com/acs/gpu-prometheus-exporter-ppu",
+      "target": "harbor.isuanova.com/mirrors/registry-cn-wulanchabu.ack.aliyuncs.com/acs/gpu-prometheus-exporter-ppu",
+      "versions": [
+        {
+          "tag": "ppu-v4.5.3-1.12.16-4.8.2.1-2-0a7d2d1c-aliyun",
+          "digest": "sha256:b04e2535e5f334bc8a262f8a9223d5cf82b340c6d7d36bbbd89091542938c191",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
       "id": "observability/grafana",
       "name": "grafana",
       "category": "observability",
@@ -1511,6 +1527,22 @@
         {
           "tag": "16.15-system-trixie",
           "digest": "sha256:1546be7d23066aaf9eb75b07df17c843c98483cede7afdbaf01dca785fb3bf60",
+          "platforms": [
+            "linux/amd64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thead/ppu-device-plugin",
+      "name": "ppu-device-plugin",
+      "category": "thead",
+      "source": "registry-cn-wulanchabu.ack.aliyuncs.com/acs/ppu-device-plugin",
+      "target": "harbor.isuanova.com/mirrors/registry-cn-wulanchabu.ack.aliyuncs.com/acs/ppu-device-plugin",
+      "versions": [
+        {
+          "tag": "v1.4.0-8a13b6d4-topology-aliyun",
+          "digest": "sha256:80c1ce0b126d2af3725b8321763f09b5fc8dc3faa945e58c61e32a5612a9b01b",
           "platforms": [
             "linux/amd64"
           ]
