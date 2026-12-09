@@ -626,12 +626,12 @@
       "id": "thead/gpu-prometheus-exporter-ppu",
       "name": "gpu-prometheus-exporter-ppu",
       "category": "thead",
-      "source": "registry-cn-wulanchabu.ack.aliyuncs.com/acs/gpu-prometheus-exporter-ppu",
+      "source": "harbor.isuanova.com/t-head/acs/gpu-prometheus-exporter-ppu",
       "target": "harbor.isuanova.com/mirrors/registry-cn-wulanchabu.ack.aliyuncs.com/acs/gpu-prometheus-exporter-ppu",
       "versions": [
         {
           "tag": "ppu-v4.5.3-1.12.16-4.8.2.1-2-0a7d2d1c-aliyun",
-          "digest": "sha256:b04e2535e5f334bc8a262f8a9223d5cf82b340c6d7d36bbbd89091542938c191",
+          "digest": "sha256:31114248ade0eefa1860e1e9d4dea7c58affe08ede7f2dde08d6217d57a7834a",
           "platforms": [
             "linux/amd64"
           ]
@@ -1537,7 +1537,7 @@
       "id": "thead/ppu-device-plugin",
       "name": "ppu-device-plugin",
       "category": "thead",
-      "source": "registry-cn-wulanchabu.ack.aliyuncs.com/acs/ppu-device-plugin",
+      "source": "harbor.isuanova.com/t-head/acs/ppu-device-plugin",
       "target": "harbor.isuanova.com/mirrors/registry-cn-wulanchabu.ack.aliyuncs.com/acs/ppu-device-plugin",
       "versions": [
         {
