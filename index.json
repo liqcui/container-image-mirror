@@ -1199,6 +1199,13 @@
           "platforms": [
             "linux/amd64"
           ]
+        },
+        {
+          "tag": "3.9.1.2-ubuntu24.04-amd64",
+          "digest": "sha256:e9bb170266479520be4ad24421e7675a83dbcb432198923ab86d884ca320582b",
+          "platforms": [
+            "linux/amd64"
+          ]
         }
       ]
     },
